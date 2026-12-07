@@ -305,7 +305,7 @@ The original and sonicated files describe the **same 18 runs and identical synth
  
 **Please cite**
  
-> **Bribiesca, A. ,  Pang, E. , Edelborg, K.** *Focused-optimization_BaTiO3_Needle-BO*. Zenodo - Github, **2026**. https://doi.org/**[TODO]**
+> **Bribiesca, A. ,  Pang, E. , Edelborg, K.** *Focused-optimization_BaTiO3_Needle-BO*. Zenodo - Github, **2026**. https://doi.org/10.5281/zenodo.24957810**
  
 and the related article **[TODO: AI4Mat workshop paper / journal DOI]**. GitHub's "Cite this repository" button reads `CITATION.cff`.
  
