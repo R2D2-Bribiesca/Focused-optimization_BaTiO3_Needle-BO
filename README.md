@@ -311,7 +311,7 @@ and the related article **[TODO: AI4Mat workshop paper / journal DOI]**. GitHub'
  
 **Licenses.** Data (`data/`, `outputs/`): **CC BY 4.0**. Code (`notebooks/`, scripts): **MIT**. **[TODO: confirm with co-authors/institution]**
  
-**Funding / acknowledgements.** **[We thank grants, facilities (XRD/SEM), colleagues]**
+**Funding / acknowledgements.** **We are grateful to faculty members and teaching assistants affiliated with AI4Materials discovery course that have guided us throughout the development of this project.**
  
 **Contact.** **Arturo Bribiesca Hernández, arturobribieshdz@gmail.com, https://orcid.org/0009-0006-5923-441X, Danmarks Tekniske Universitet & Tec de Monterrey, EIC. 
  
