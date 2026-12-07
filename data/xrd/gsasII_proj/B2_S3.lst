@@ -1,0 +1,856 @@
+********************************************************************************
+   General Structure Analysis System-II Crystal Structure Refinement
+              by Robert B. Von Dreele & Brian H. Toby
+                Argonne National Laboratory(C), 2010
+ This product includes software developed by the UChicago Argonne, LLC,
+            as Operator of Argonne National Laboratory.
+                          Please cite:
+   B.H. Toby & R.B. Von Dreele, J. Appl. Cryst. 46, 544-549 (2013)
+********************************************************************************
+ Least squares controls:
+ Refinement type: analytic Hessian
+ Maximum number of cycles: 3
+ Regularize hydrogens (if any): False
+ Initial shift factor: 1.000
+
+ Phases:
+
+ Phase name: BaTiO3_exp
+=======================================================================================================================================
+
+ X-ray scattering factors:
+   Symbol     fa                                      fb                                      fc
+---------------------------------------------------------------------------------------------------
+ Ba        20.33610  19.29700  10.88800   2.69590   3.21600   0.27560  20.20730 167.20200   2.77310
+ Ti         9.75950   7.35580   1.69910   1.90210   7.85080   0.50000  35.63380 116.10500   1.28070
+ O          3.04850   2.28680   1.54630   0.86700  13.27710   5.70110   0.32390  32.90890   0.25080
+
+ Electron scattering factors:
+   Symbol     fa                                                fb
+---------------------------------------------------------------------------------------------------
+ Ba         0.52290   2.28740   4.72430   5.08070   5.63890   0.14340   1.60190   9.45110  42.76850 148.49690
+ Ti         0.21230   0.89600   2.17650   3.04360   2.44390   0.13990   1.45680   6.75340  33.11680 101.82380
+ O          0.03650   0.17290   0.58050   0.88140   0.31210   0.06520   0.61840   2.94490   9.62980  28.21940
+
+ Neutron scattering factors:
+   Symbol   isotope       mass       b       resonant terms
+---------------------------------------------------------------------------------------------------
+ Ba      Nat. Abund.    137.330    0.507
+ Ti      Nat. Abund.     47.900   -0.337
+ O       Nat. Abund.     15.999    0.580
+
+ Space Group: P m -3 m
+ The lattice is centrosymmetric primitive cubic
+ The Laue symmetry is m3m
+ The lattice point group is m3m
+ Multiplicity of a general site is 48
+ The inversion center is located at 0,0,0
+ 
+ The equivalent positions are:
+
+ ( 1)     X,     Y,     Z 
+ ( 2)     Z,     X,     Y 
+ ( 3)     Y,     Z,     X 
+ ( 4)     X,     Y,    -Z 
+ ( 5)    -Z,     X,     Y 
+ ( 6)     Y,    -Z,     X 
+ ( 7)    -Z,     X,    -Y 
+ ( 8)    -Y,    -Z,     X 
+ ( 9)     Y,    -Z,    -X 
+ (10)    -X,     Y,    -Z 
+ (11)    -Z,    -X,     Y 
+ (12)     X,    -Y,    -Z 
+ (13)     Y,     X,     Z 
+ (14)     Z,     Y,     X 
+ (15)     X,     Z,     Y 
+ (16)     Y,     X,    -Z 
+ (17)    -Z,     Y,     X 
+ (18)     X,    -Z,     Y 
+ (19)    -Z,     Y,    -X 
+ (20)    -X,    -Z,     Y 
+ (21)     X,    -Z,    -Y 
+ (22)    -Y,     X,    -Z 
+ (23)    -Z,    -Y,     X 
+ (24)     Y,    -X,    -Z 
+
+ Atoms:
+   name    type  refine?   x         y         z      frac site sym  mult I/A   Uiso     U11     U22     U33     U12     U13     U23
+---------------------------------------------------------------------------------------------------------------------------------------
+    Ba1     Ba          0.50000   0.50000   0.50000   1.000    m3m    1    I 0.00659                                                
+    Ti2     Ti          0.00000   0.00000   0.00000   1.000    m3m    1    I 0.01630                                                
+     O3      O          0.50000   0.02000   0.02000   0.250mm2(yz)   12    I 0.02296                                                
+
+ Unit cell: a = 4.01000 b = 4.01000 c = 4.01000 alpha = 90.000 beta = 90.000 gamma = 90.000 volume = 64.481 Refine? False
+
+ Phase name: BaTiO3_P4mm
+=======================================================================================================================================
+
+ X-ray scattering factors:
+   Symbol     fa                                      fb                                      fc
+---------------------------------------------------------------------------------------------------
+ Ba        20.33610  19.29700  10.88800   2.69590   3.21600   0.27560  20.20730 167.20200   2.77310
+ Ti         9.75950   7.35580   1.69910   1.90210   7.85080   0.50000  35.63380 116.10500   1.28070
+ O          3.04850   2.28680   1.54630   0.86700  13.27710   5.70110   0.32390  32.90890   0.25080
+
+ Electron scattering factors:
+   Symbol     fa                                                fb
+---------------------------------------------------------------------------------------------------
+ Ba         0.52290   2.28740   4.72430   5.08070   5.63890   0.14340   1.60190   9.45110  42.76850 148.49690
+ Ti         0.21230   0.89600   2.17650   3.04360   2.44390   0.13990   1.45680   6.75340  33.11680 101.82380
+ O          0.03650   0.17290   0.58050   0.88140   0.31210   0.06520   0.61840   2.94490   9.62980  28.21940
+
+ Neutron scattering factors:
+   Symbol   isotope       mass       b       resonant terms
+---------------------------------------------------------------------------------------------------
+ Ba      Nat. Abund.    137.330    0.507
+ Ti      Nat. Abund.     47.900   -0.337
+ O       Nat. Abund.     15.999    0.580
+
+ Space Group: P 4 m m
+ The lattice is noncentrosymmetric primitive tetragonal
+ The Laue symmetry is 4/mmm
+ The lattice point group is 4mm
+ Multiplicity of a general site is 8
+ The location of the origin is arbitrary in z
+ 
+ The equivalent positions are:
+
+ ( 1)     X,     Y,     Z 
+ ( 2)    -Y,     X,     Z 
+ ( 3)    -X,    -Y,     Z 
+ ( 4)     Y,    -X,     Z 
+ ( 5)    -X,     Y,     Z 
+ ( 6)    -Y,    -X,     Z 
+ ( 7)     X,    -Y,     Z 
+ ( 8)     Y,     X,     Z 
+
+ Atoms:
+   name    type  refine?   x         y         z      frac site sym  mult I/A   Uiso     U11     U22     U33     U12     U13     U23
+---------------------------------------------------------------------------------------------------------------------------------------
+    Ba0     Ba          0.50000   0.50000   0.58254   1.000 4mm(z)    1    I 0.01000                                                
+    Ti1     Ti          0.00000   0.00000   0.10004   1.000 4mm(z)    1    I 0.01000                                                
+     O2      O          0.00000   0.50000   0.06422   1.000 mm2(z)    2    I 0.01000                                                
+     O3      O          0.00000   0.00000   0.54897   1.000 4mm(z)    1    I 0.01000                                                
+
+ Unit cell: a = 3.99038 b = 3.99038 c = 4.10266 alpha = 90.000 beta = 90.000 gamma = 90.000 volume = 65.327 Refine? False
+
+ Phase name: H2Ti3O7
+=======================================================================================================================================
+
+ X-ray scattering factors:
+   Symbol     fa                                      fb                                      fc
+---------------------------------------------------------------------------------------------------
+ Ti         9.75950   7.35580   1.69910   1.90210   7.85080   0.50000  35.63380 116.10500   1.28070
+ H          0.49300   0.32291   0.14019   0.04081  10.51090  26.12570   3.14236  57.79970   0.00304
+ O          3.04850   2.28680   1.54630   0.86700  13.27710   5.70110   0.32390  32.90890   0.25080
+
+ Electron scattering factors:
+   Symbol     fa                                                fb
+---------------------------------------------------------------------------------------------------
+ Ti         0.21230   0.89600   2.17650   3.04360   2.44390   0.13990   1.45680   6.75340  33.11680 101.82380
+ H          0.00880   0.04490   0.14810   0.23560   0.09140   0.11520   1.08670   4.97550  16.55910  43.27430
+ O          0.03650   0.17290   0.58050   0.88140   0.31210   0.06520   0.61840   2.94490   9.62980  28.21940
+
+ Neutron scattering factors:
+   Symbol   isotope       mass       b       resonant terms
+---------------------------------------------------------------------------------------------------
+ Ti      Nat. Abund.     47.900   -0.337
+ H       Nat. Abund.      1.008   -0.374
+ O       Nat. Abund.     15.999    0.580
+
+ Space Group: C 2/m
+ The lattice is centrosymmetric C-centered monoclinic
+ The Laue symmetry is 2/m
+ The lattice point group is 2/m
+ Multiplicity of a general site is 8
+ The unique monoclinic axis is b
+ The inversion center is located at 0,0,0
+ 
+ The equivalent positions are:
+
+ (0,0,0; 1/2,1/2,0)+
+
+ ( 1)     X,     Y,     Z 
+ ( 2)    -X,     Y,    -Z 
+
+ Atoms:
+   name    type  refine?   x         y         z      frac site sym  mult I/A   Uiso     U11     U22     U33     U12     U13     U23
+---------------------------------------------------------------------------------------------------------------------------------------
+    Ti0     Ti          0.12709   0.00000   0.83967   1.000   m(y)    4    I 0.01000                                                
+    Ti1     Ti          0.17713   0.00000   0.50700   1.000   m(y)    4    I 0.01000                                                
+    Ti2     Ti          0.23108   0.00000   0.21128   1.000   m(y)    4    I 0.01000                                                
+     H3      H          0.02822   0.00000   0.59481   1.000   m(y)    4    I 0.01000                                                
+     H4      H          0.03698   0.00000   0.19420   1.000   m(y)    4    I 0.01000                                                
+     O5      O          0.02166   0.00000   0.84477   1.000   m(y)    4    I 0.01000                                                
+     O6      O          0.08680   0.00000   0.60594   1.000   m(y)    4    I 0.01000                                                
+     O7      O          0.13928   0.00000   0.32040   1.000   m(y)    4    I 0.01000                                                
+     O8      O          0.15485   0.50000   0.82452   1.000   m(y)    4    I 0.01000                                                
+     O9      O          0.17461   0.00000   0.03685   1.000   m(y)    4    I 0.01000                                                
+    O10      O          0.20751   0.50000   0.53993   1.000   m(y)    4    I 0.01000                                                
+    O11      O          0.23862   0.00000   0.74763   1.000   m(y)    4    I 0.01000                                                
+
+ Unit cell: a = 16.73997 b = 3.77765 c = 9.50732 alpha = 90.000 beta = 100.283 gamma = 90.000 volume = 591.565 Refine? False
+
+ Phase name: BaCO3
+=======================================================================================================================================
+
+ X-ray scattering factors:
+   Symbol     fa                                      fb                                      fc
+---------------------------------------------------------------------------------------------------
+ Ba        20.33610  19.29700  10.88800   2.69590   3.21600   0.27560  20.20730 167.20200   2.77310
+ C          2.31000   1.02000   1.58860   0.86500  20.84390  10.20750   0.56870  51.65120   0.21560
+ O          3.04850   2.28680   1.54630   0.86700  13.27710   5.70110   0.32390  32.90890   0.25080
+
+ Electron scattering factors:
+   Symbol     fa                                                fb
+---------------------------------------------------------------------------------------------------
+ Ba         0.52290   2.28740   4.72430   5.08070   5.63890   0.14340   1.60190   9.45110  42.76850 148.49690
+ C          0.04890   0.20910   0.75370   1.14200   0.35550   0.11400   1.08250   5.42810  17.88110  51.13410
+ O          0.03650   0.17290   0.58050   0.88140   0.31210   0.06520   0.61840   2.94490   9.62980  28.21940
+
+ Neutron scattering factors:
+   Symbol   isotope       mass       b       resonant terms
+---------------------------------------------------------------------------------------------------
+ Ba      Nat. Abund.    137.330    0.507
+ C       Nat. Abund.     12.011    0.665
+ O       Nat. Abund.     15.999    0.580
+
+ Space Group: P n m a
+ The lattice is centrosymmetric primitive orthorhombic
+ The Laue symmetry is mmm
+ The lattice point group is mmm
+ Multiplicity of a general site is 8
+ The inversion center is located at 0,0,0
+ 
+ The equivalent positions are:
+
+ ( 1)     X,     Y,     Z 
+ ( 2) 1/2-X, 1/2+Y, 1/2+Z 
+ ( 3)     X, 1/2-Y,     Z 
+ ( 4) 1/2-X,    -Y, 1/2+Z 
+
+ Atoms:
+   name    type  refine?   x         y         z      frac site sym  mult I/A   Uiso     U11     U22     U33     U12     U13     U23
+---------------------------------------------------------------------------------------------------------------------------------------
+    Ba0     Ba          0.24602   0.75000   0.58389   1.000   m(y)    4    I 0.01000                                                
+     C1      C          0.08050   0.75000   0.24381   1.000   m(y)    4    I 0.01000                                                
+     O2      O          0.08031   0.54079   0.31595   1.000      1    8    I 0.01000                                                
+     O3      O          0.08799   0.75000   0.09978   1.000   m(y)    4    I 0.01000                                                
+
+ Unit cell: a = 6.41636 b = 5.35923 c = 8.97996 alpha = 90.000 beta = 90.000 gamma = 90.000 volume = 308.792 Refine? False
+
+ Phase name: Ba2TiO4
+=======================================================================================================================================
+
+ X-ray scattering factors:
+   Symbol     fa                                      fb                                      fc
+---------------------------------------------------------------------------------------------------
+ Ba        20.33610  19.29700  10.88800   2.69590   3.21600   0.27560  20.20730 167.20200   2.77310
+ Ti         9.75950   7.35580   1.69910   1.90210   7.85080   0.50000  35.63380 116.10500   1.28070
+ O          3.04850   2.28680   1.54630   0.86700  13.27710   5.70110   0.32390  32.90890   0.25080
+
+ Electron scattering factors:
+   Symbol     fa                                                fb
+---------------------------------------------------------------------------------------------------
+ Ba         0.52290   2.28740   4.72430   5.08070   5.63890   0.14340   1.60190   9.45110  42.76850 148.49690
+ Ti         0.21230   0.89600   2.17650   3.04360   2.44390   0.13990   1.45680   6.75340  33.11680 101.82380
+ O          0.03650   0.17290   0.58050   0.88140   0.31210   0.06520   0.61840   2.94490   9.62980  28.21940
+
+ Neutron scattering factors:
+   Symbol   isotope       mass       b       resonant terms
+---------------------------------------------------------------------------------------------------
+ Ba      Nat. Abund.    137.330    0.507
+ Ti      Nat. Abund.     47.900   -0.337
+ O       Nat. Abund.     15.999    0.580
+
+ Space Group: P 1
+ The lattice is noncentrosymmetric primitive triclinic
+ The Laue symmetry is -1
+ The lattice point group is 1
+ Multiplicity of a general site is 1
+ The location of the origin is arbitrary in xyz
+ 
+ The equivalent positions are:
+
+ ( 1)     X,     Y,     Z 
+
+ Atoms:
+   name    type  refine?   x         y         z      frac site sym  mult I/A   Uiso     U11     U22     U33     U12     U13     U23
+---------------------------------------------------------------------------------------------------------------------------------------
+    Ba0     Ba          0.99887   0.97505   0.30138   1.000      1    1    I 0.01000                                                
+    Ba1     Ba          0.49887   0.02495   0.19862   1.000      1    1    I 0.01000                                                
+    Ba2     Ba          0.00113   0.02495   0.69862   1.000      1    1    I 0.01000                                                
+    Ba3     Ba          0.50113   0.97505   0.80138   1.000      1    1    I 0.01000                                                
+    Ba4     Ba          0.65772   0.30683   0.42534   1.000      1    1    I 0.01000                                                
+    Ba5     Ba          0.15772   0.69317   0.07466   1.000      1    1    I 0.01000                                                
+    Ba6     Ba          0.34228   0.69317   0.57466   1.000      1    1    I 0.01000                                                
+    Ba7     Ba          0.84228   0.30683   0.92534   1.000      1    1    I 0.01000                                                
+    Ti8     Ti          0.22012   0.34389   0.41684   1.000      1    1    I 0.01000                                                
+    Ti9     Ti          0.72012   0.65611   0.08316   1.000      1    1    I 0.01000                                                
+   Ti10     Ti          0.77988   0.65611   0.58316   1.000      1    1    I 0.01000                                                
+   Ti11     Ti          0.27988   0.34389   0.91684   1.000      1    1    I 0.01000                                                
+    O12      O          0.32019   0.25864   0.57134   1.000      1    1    I 0.01000                                                
+    O13      O          0.82019   0.74136   0.92866   1.000      1    1    I 0.01000                                                
+    O14      O          0.67981   0.74136   0.42866   1.000      1    1    I 0.01000                                                
+    O15      O          0.17981   0.25864   0.07134   1.000      1    1    I 0.01000                                                
+    O16      O          0.32451   0.14456   0.36135   1.000      1    1    I 0.01000                                                
+    O17      O          0.82451   0.85544   0.13865   1.000      1    1    I 0.01000                                                
+    O18      O          0.67549   0.85544   0.63865   1.000      1    1    I 0.01000                                                
+    O19      O          0.17549   0.14456   0.86135   1.000      1    1    I 0.01000                                                
+    O20      O          0.26008   0.66675   0.31143   1.000      1    1    I 0.01000                                                
+    O21      O          0.76008   0.33325   0.18857   1.000      1    1    I 0.01000                                                
+    O22      O          0.73992   0.33325   0.68857   1.000      1    1    I 0.01000                                                
+    O23      O          0.23992   0.66675   0.81143   1.000      1    1    I 0.01000                                                
+    O24      O          0.00832   0.72080   0.56584   1.000      1    1    I 0.01000                                                
+    O25      O          0.50832   0.27920   0.93416   1.000      1    1    I 0.01000                                                
+    O26      O          0.99168   0.27920   0.43416   1.000      1    1    I 0.01000                                                
+    O27      O          0.49168   0.72080   0.06584   1.000      1    1    I 0.01000                                                
+
+ Unit cell: a = 7.72762 b = 6.17442 c = 11.91851 alpha = 62.529 beta = 90.000 gamma = 90.000 volume = 504.553 Refine? False
+
+ Phase name: BaTi2O5
+=======================================================================================================================================
+
+ X-ray scattering factors:
+   Symbol     fa                                      fb                                      fc
+---------------------------------------------------------------------------------------------------
+ Ba        20.33610  19.29700  10.88800   2.69590   3.21600   0.27560  20.20730 167.20200   2.77310
+ Ti         9.75950   7.35580   1.69910   1.90210   7.85080   0.50000  35.63380 116.10500   1.28070
+ O          3.04850   2.28680   1.54630   0.86700  13.27710   5.70110   0.32390  32.90890   0.25080
+
+ Electron scattering factors:
+   Symbol     fa                                                fb
+---------------------------------------------------------------------------------------------------
+ Ba         0.52290   2.28740   4.72430   5.08070   5.63890   0.14340   1.60190   9.45110  42.76850 148.49690
+ Ti         0.21230   0.89600   2.17650   3.04360   2.44390   0.13990   1.45680   6.75340  33.11680 101.82380
+ O          0.03650   0.17290   0.58050   0.88140   0.31210   0.06520   0.61840   2.94490   9.62980  28.21940
+
+ Neutron scattering factors:
+   Symbol   isotope       mass       b       resonant terms
+---------------------------------------------------------------------------------------------------
+ Ba      Nat. Abund.    137.330    0.507
+ Ti      Nat. Abund.     47.900   -0.337
+ O       Nat. Abund.     15.999    0.580
+
+ Space Group: P 1
+ The lattice is noncentrosymmetric primitive triclinic
+ The Laue symmetry is -1
+ The lattice point group is 1
+ Multiplicity of a general site is 1
+ The location of the origin is arbitrary in xyz
+ 
+ The equivalent positions are:
+
+ ( 1)     X,     Y,     Z 
+
+ Atoms:
+   name    type  refine?   x         y         z      frac site sym  mult I/A   Uiso     U11     U22     U33     U12     U13     U23
+---------------------------------------------------------------------------------------------------------------------------------------
+    Ba0     Ba          0.36613   0.37125   0.98274   1.000      1    1    I 0.01000                                                
+    Ba1     Ba          0.62875   0.63387   0.01726   1.000      1    1    I 0.01000                                                
+    Ba2     Ba          0.49541   0.50459   0.50000   1.000      1    1    I 0.01000                                                
+    Ti3     Ti          0.06112   0.01708   0.79010   1.000      1    1    I 0.01000                                                
+    Ti4     Ti          0.15677   0.17578   0.30586   1.000      1    1    I 0.01000                                                
+    Ti5     Ti          0.82422   0.84323   0.69414   1.000      1    1    I 0.01000                                                
+    Ti6     Ti          0.19352   0.22029   0.62662   1.000      1    1    I 0.01000                                                
+    Ti7     Ti          0.98292   0.93888   0.20990   1.000      1    1    I 0.01000                                                
+    Ti8     Ti          0.77971   0.80648   0.37338   1.000      1    1    I 0.01000                                                
+     O9      O          0.20409   0.21867   0.12319   1.000      1    1    I 0.01000                                                
+    O10      O          0.72419   0.74649   0.60033   1.000      1    1    I 0.01000                                                
+    O11      O          0.31432   0.33499   0.66175   1.000      1    1    I 0.01000                                                
+    O12      O          0.14274   0.16223   0.81392   1.000      1    1    I 0.01000                                                
+    O13      O          0.98674   0.01326   0.00000   1.000      1    1    I 0.01000                                                
+    O14      O          0.66501   0.68568   0.33825   1.000      1    1    I 0.01000                                                
+    O15      O          0.83776   0.85726   0.18608   1.000      1    1    I 0.01000                                                
+    O16      O          0.78133   0.79591   0.87681   1.000      1    1    I 0.01000                                                
+    O17      O          0.51681   0.55362   0.79036   1.000      1    1    I 0.01000                                                
+    O18      O          0.92776   0.95665   0.71173   1.000      1    1    I 0.01000                                                
+    O19      O          0.44638   0.48319   0.20964   1.000      1    1    I 0.01000                                                
+    O20      O          0.09955   0.11758   0.57312   1.000      1    1    I 0.01000                                                
+    O21      O          0.25351   0.27581   0.39967   1.000      1    1    I 0.01000                                                
+    O22      O          0.88242   0.90045   0.42688   1.000      1    1    I 0.01000                                                
+    O23      O          0.04335   0.07224   0.28827   1.000      1    1    I 0.01000                                                
+
+ Unit cell: a = 8.70246 b = 8.70246 c = 9.49642 alpha = 77.311 beta = 77.311 gamma = 26.114 volume = 308.408 Refine? False
+
+ Phase: BaTiO3_exp in histogram: PWDR BT N B2 S3.xy
+=======================================================================================================================================
+ Phase fraction  :     0.8924 Refine? True
+ Extinction coeff:     0.0000 Refine? False
+ March-Dollase PO:     1.0000 Refine? False Axis: 0 0 1
+
+ Size model    : isotropic equatorial:       1.000 Refine? False
+	 LG mixing coeff.:       1.0000 Refine? False
+
+ Mustrain model: isotropic equatorial:      1000.0 Refine? False
+	 LG mixing coeff.:      1.0000 Refine? False
+
+ Hydrostatic/elastic strain:
+ names :         D11          eA
+ values:           0           0
+ refine:       False       False
+
+ Phase: BaTiO3_P4mm in histogram: PWDR BT N B2 S3.xy
+=======================================================================================================================================
+ Phase fraction  :    0.09156 Refine? True
+ Extinction coeff:     0.0000 Refine? False
+ March-Dollase PO:     1.0000 Refine? False Axis: 0 0 1
+
+ Size model    : isotropic equatorial:       1.000 Refine? False
+	 LG mixing coeff.:       1.0000 Refine? False
+
+ Mustrain model: isotropic equatorial:      1000.0 Refine? False
+	 LG mixing coeff.:      1.0000 Refine? False
+
+ Hydrostatic/elastic strain:
+ names :         D11         D33
+ values:           0           0
+ refine:       False       False
+
+ Phase: H2Ti3O7 in histogram: PWDR BT N B2 S3.xy
+=======================================================================================================================================
+ Phase fraction  :    0.01112 Refine? True
+ Extinction coeff:     0.0000 Refine? False
+ March-Dollase PO:     1.0000 Refine? False Axis: 0 0 1
+
+ Size model    : isotropic equatorial:       1.000 Refine? False
+	 LG mixing coeff.:       1.0000 Refine? False
+
+ Mustrain model: isotropic equatorial:      1000.0 Refine? False
+	 LG mixing coeff.:      1.0000 Refine? False
+
+ Hydrostatic/elastic strain:
+ names :         D11         D22         D33         D13
+ values:           0           0           0           0
+ refine:       False       False       False       False
+
+ Phase: BaCO3 in histogram: PWDR BT N B2 S3.xy
+=======================================================================================================================================
+ Phase fraction  :      1e-12 Refine? True
+ Extinction coeff:     0.0000 Refine? False
+ March-Dollase PO:     1.0000 Refine? False Axis: 0 0 1
+
+ Size model    : isotropic equatorial:       1.000 Refine? False
+	 LG mixing coeff.:       1.0000 Refine? False
+
+ Mustrain model: isotropic equatorial:      1000.0 Refine? False
+	 LG mixing coeff.:      1.0000 Refine? False
+
+ Hydrostatic/elastic strain:
+ names :         D11         D22         D33
+ values:           0           0           0
+ refine:       False       False       False
+
+ Phase: Ba2TiO4 in histogram: PWDR BT N B2 S3.xy
+=======================================================================================================================================
+ Phase fraction  :  0.0001419 Refine? True
+ Extinction coeff:     0.0000 Refine? False
+ March-Dollase PO:     1.0000 Refine? False Axis: 0 0 1
+
+ Size model    : isotropic equatorial:       1.000 Refine? False
+	 LG mixing coeff.:       1.0000 Refine? False
+
+ Mustrain model: isotropic equatorial:      1000.0 Refine? False
+	 LG mixing coeff.:      1.0000 Refine? False
+
+ Hydrostatic/elastic strain:
+ names :         D11         D22         D33         D12         D13         D23
+ values:           0           0           0           0           0           0
+ refine:       False       False       False       False       False       False
+
+ Phase: BaTi2O5 in histogram: PWDR BT N B2 S3.xy
+=======================================================================================================================================
+ Phase fraction  :   0.004941 Refine? True
+ Extinction coeff:     0.0000 Refine? False
+ March-Dollase PO:     1.0000 Refine? False Axis: 0 0 1
+
+ Size model    : isotropic equatorial:       1.000 Refine? False
+	 LG mixing coeff.:       1.0000 Refine? False
+
+ Mustrain model: isotropic equatorial:      1000.0 Refine? False
+	 LG mixing coeff.:      1.0000 Refine? False
+
+ Hydrostatic/elastic strain:
+ names :         D11         D22         D33         D12         D13         D23
+ values:           0           0           0           0           0           0
+ refine:       False       False       False       False       False       False
+
+ Histogram: PWDR BT N B2 S3.xy histogram Id: 0
+=======================================================================================================================================
+ Instrument type: Bragg-Brentano
+ Histogram limits:    15.00 deg to    80.00 deg
+
+ Sample Parameters:
+ Goniometer omega = 0.00, chi = 0.00, phi = 0.00
+ name  :         Scale         Shift  Transparency    SurfRoughA    SurfRoughB
+ value :      142.6600        0.0000        0.0000        0.0000        0.0000
+ refine:          True         False         False         False         False
+
+ Instrument Parameters:
+ name  :     Azimuth I(L2)/I(L1)        Lam1        Lam2    Polariz.        SH/L           U           V           W
+ value :    0.000000    0.500000    1.540593    1.544400    0.500000    0.002000  505.511000   -2.000000   -1.964000
+ refine:                   False                               False       False       False       False       False
+
+ name  :           X           Y           Z        Zero
+ value :    7.608000    0.000000    0.000000   -0.015217
+ refine:       False       False       False        True
+
+ Background function: chebyschev-1 Refine? True
+ Coefficients:   1283.591 -1121.844   555.395  -168.631    64.448    -6.308
+ Fixed background file: ; mult: 1.000  Refine? False
+
+ Refinement results:
+---------------------------------------------------------------------------------------------------------------------------------------
+ Number of function calls: 3 No. of observations: 5982 No. of parameters: 13 User rejected: 0 Sp. gp. extinct: 0
+ Refinement time =   51.188s,   51.188s/cycle, for 1 cycles
+ wR =   11.69%, chi**2 =       116503, GOF =   4.42
+----------------------------------------------------------------------------------------------------------------------------------
+Parameters generated by constraints
+
+ name  :      ::constr0      ::constr1      ::constr2      ::constr3      ::constr4
+ value :       -0.08240       -0.19074       -0.25921       -0.36626       -0.62758
+ sig   :        0.00361        0.00238        0.00125        0.00163        0.00295 
+
+ Phases:
+ Result for phase: BaTiO3_exp
+=======================================================================================================================================
+
+ Atoms:
+   name      x         y         z      frac   Uiso     U11     U22     U33     U12     U13     U23
+---------------------------------------------------------------------------------------------------------------------------------------
+    Ba1     Ba:
+ values:   0.50000   0.50000   0.50000   1.000 0.00659
+ sig   :                                               
+    Ti2     Ti:
+ values:   0.00000   0.00000   0.00000   1.000 0.01630
+ sig   :                                               
+     O3      O:
+ values:   0.50000   0.02000   0.02000   0.250 0.02296
+ sig   :                                               
+
+ Density: 6.0061 g/cm**3
+ Result for phase: BaTiO3_P4mm
+=======================================================================================================================================
+
+ Atoms:
+   name      x         y         z      frac   Uiso     U11     U22     U33     U12     U13     U23
+---------------------------------------------------------------------------------------------------------------------------------------
+    Ba0     Ba:
+ values:   0.50000   0.50000   0.58254   1.000 0.01000
+ sig   :                                               
+    Ti1     Ti:
+ values:   0.00000   0.00000   0.10004   1.000 0.01000
+ sig   :                                               
+     O2      O:
+ values:   0.00000   0.50000   0.06422   1.000 0.01000
+ sig   :                                               
+     O3      O:
+ values:   0.00000   0.00000   0.54897   1.000 0.01000
+ sig   :                                               
+
+ Density: 5.9284 g/cm**3
+ Result for phase: H2Ti3O7
+=======================================================================================================================================
+
+ Atoms:
+   name      x         y         z      frac   Uiso     U11     U22     U33     U12     U13     U23
+---------------------------------------------------------------------------------------------------------------------------------------
+    Ti0     Ti:
+ values:   0.12709   0.00000   0.83967   1.000 0.01000
+ sig   :                                               
+    Ti1     Ti:
+ values:   0.17713   0.00000   0.50700   1.000 0.01000
+ sig   :                                               
+    Ti2     Ti:
+ values:   0.23108   0.00000   0.21128   1.000 0.01000
+ sig   :                                               
+     H3      H:
+ values:   0.02822   0.00000   0.59481   1.000 0.01000
+ sig   :                                               
+     H4      H:
+ values:   0.03698   0.00000   0.19420   1.000 0.01000
+ sig   :                                               
+     O5      O:
+ values:   0.02166   0.00000   0.84477   1.000 0.01000
+ sig   :                                               
+     O6      O:
+ values:   0.08680   0.00000   0.60594   1.000 0.01000
+ sig   :                                               
+     O7      O:
+ values:   0.13928   0.00000   0.32040   1.000 0.01000
+ sig   :                                               
+     O8      O:
+ values:   0.15485   0.50000   0.82452   1.000 0.01000
+ sig   :                                               
+     O9      O:
+ values:   0.17461   0.00000   0.03685   1.000 0.01000
+ sig   :                                               
+    O10      O:
+ values:   0.20751   0.50000   0.53993   1.000 0.01000
+ sig   :                                               
+    O11      O:
+ values:   0.23862   0.00000   0.74763   1.000 0.01000
+ sig   :                                               
+
+ Density: 2.8936 g/cm**3
+ Result for phase: BaCO3
+=======================================================================================================================================
+
+ Atoms:
+   name      x         y         z      frac   Uiso     U11     U22     U33     U12     U13     U23
+---------------------------------------------------------------------------------------------------------------------------------------
+    Ba0     Ba:
+ values:   0.24602   0.75000   0.58389   1.000 0.01000
+ sig   :                                               
+     C1      C:
+ values:   0.08050   0.75000   0.24381   1.000 0.01000
+ sig   :                                               
+     O2      O:
+ values:   0.08031   0.54079   0.31595   1.000 0.01000
+ sig   :                                               
+     O3      O:
+ values:   0.08799   0.75000   0.09978   1.000 0.01000
+ sig   :                                               
+
+ Density: 4.2448 g/cm**3
+ Result for phase: Ba2TiO4
+=======================================================================================================================================
+
+ Atoms:
+   name      x         y         z      frac   Uiso     U11     U22     U33     U12     U13     U23
+---------------------------------------------------------------------------------------------------------------------------------------
+    Ba0     Ba:
+ values:   0.99887   0.97505   0.30138   1.000 0.01000
+ sig   :                                               
+    Ba1     Ba:
+ values:   0.49887   0.02495   0.19862   1.000 0.01000
+ sig   :                                               
+    Ba2     Ba:
+ values:   0.00113   0.02495   0.69862   1.000 0.01000
+ sig   :                                               
+    Ba3     Ba:
+ values:   0.50113   0.97505   0.80138   1.000 0.01000
+ sig   :                                               
+    Ba4     Ba:
+ values:   0.65772   0.30683   0.42534   1.000 0.01000
+ sig   :                                               
+    Ba5     Ba:
+ values:   0.15772   0.69317   0.07466   1.000 0.01000
+ sig   :                                               
+    Ba6     Ba:
+ values:   0.34228   0.69317   0.57466   1.000 0.01000
+ sig   :                                               
+    Ba7     Ba:
+ values:   0.84228   0.30683   0.92534   1.000 0.01000
+ sig   :                                               
+    Ti8     Ti:
+ values:   0.22012   0.34389   0.41684   1.000 0.01000
+ sig   :                                               
+    Ti9     Ti:
+ values:   0.72012   0.65611   0.08316   1.000 0.01000
+ sig   :                                               
+   Ti10     Ti:
+ values:   0.77988   0.65611   0.58316   1.000 0.01000
+ sig   :                                               
+   Ti11     Ti:
+ values:   0.27988   0.34389   0.91684   1.000 0.01000
+ sig   :                                               
+    O12      O:
+ values:   0.32019   0.25864   0.57134   1.000 0.01000
+ sig   :                                               
+    O13      O:
+ values:   0.82019   0.74136   0.92866   1.000 0.01000
+ sig   :                                               
+    O14      O:
+ values:   0.67981   0.74136   0.42866   1.000 0.01000
+ sig   :                                               
+    O15      O:
+ values:   0.17981   0.25864   0.07134   1.000 0.01000
+ sig   :                                               
+    O16      O:
+ values:   0.32451   0.14456   0.36135   1.000 0.01000
+ sig   :                                               
+    O17      O:
+ values:   0.82451   0.85544   0.13865   1.000 0.01000
+ sig   :                                               
+    O18      O:
+ values:   0.67549   0.85544   0.63865   1.000 0.01000
+ sig   :                                               
+    O19      O:
+ values:   0.17549   0.14456   0.86135   1.000 0.01000
+ sig   :                                               
+    O20      O:
+ values:   0.26008   0.66675   0.31143   1.000 0.01000
+ sig   :                                               
+    O21      O:
+ values:   0.76008   0.33325   0.18857   1.000 0.01000
+ sig   :                                               
+    O22      O:
+ values:   0.73992   0.33325   0.68857   1.000 0.01000
+ sig   :                                               
+    O23      O:
+ values:   0.23992   0.66675   0.81143   1.000 0.01000
+ sig   :                                               
+    O24      O:
+ values:   0.00832   0.72080   0.56584   1.000 0.01000
+ sig   :                                               
+    O25      O:
+ values:   0.50832   0.27920   0.93416   1.000 0.01000
+ sig   :                                               
+    O26      O:
+ values:   0.99168   0.27920   0.43416   1.000 0.01000
+ sig   :                                               
+    O27      O:
+ values:   0.49168   0.72080   0.06584   1.000 0.01000
+ sig   :                                               
+
+ Density: 5.0888 g/cm**3
+ Result for phase: BaTi2O5
+=======================================================================================================================================
+
+ Atoms:
+   name      x         y         z      frac   Uiso     U11     U22     U33     U12     U13     U23
+---------------------------------------------------------------------------------------------------------------------------------------
+    Ba0     Ba:
+ values:   0.36613   0.37125   0.98274   1.000 0.01000
+ sig   :                                               
+    Ba1     Ba:
+ values:   0.62875   0.63387   0.01726   1.000 0.01000
+ sig   :                                               
+    Ba2     Ba:
+ values:   0.49541   0.50459   0.50000   1.000 0.01000
+ sig   :                                               
+    Ti3     Ti:
+ values:   0.06112   0.01708   0.79010   1.000 0.01000
+ sig   :                                               
+    Ti4     Ti:
+ values:   0.15677   0.17578   0.30586   1.000 0.01000
+ sig   :                                               
+    Ti5     Ti:
+ values:   0.82422   0.84323   0.69414   1.000 0.01000
+ sig   :                                               
+    Ti6     Ti:
+ values:   0.19352   0.22029   0.62662   1.000 0.01000
+ sig   :                                               
+    Ti7     Ti:
+ values:   0.98292   0.93888   0.20990   1.000 0.01000
+ sig   :                                               
+    Ti8     Ti:
+ values:   0.77971   0.80648   0.37338   1.000 0.01000
+ sig   :                                               
+     O9      O:
+ values:   0.20409   0.21867   0.12319   1.000 0.01000
+ sig   :                                               
+    O10      O:
+ values:   0.72419   0.74649   0.60033   1.000 0.01000
+ sig   :                                               
+    O11      O:
+ values:   0.31432   0.33499   0.66175   1.000 0.01000
+ sig   :                                               
+    O12      O:
+ values:   0.14274   0.16223   0.81392   1.000 0.01000
+ sig   :                                               
+    O13      O:
+ values:   0.98674   0.01326   0.00000   1.000 0.01000
+ sig   :                                               
+    O14      O:
+ values:   0.66501   0.68568   0.33825   1.000 0.01000
+ sig   :                                               
+    O15      O:
+ values:   0.83776   0.85726   0.18608   1.000 0.01000
+ sig   :                                               
+    O16      O:
+ values:   0.78133   0.79591   0.87681   1.000 0.01000
+ sig   :                                               
+    O17      O:
+ values:   0.51681   0.55362   0.79036   1.000 0.01000
+ sig   :                                               
+    O18      O:
+ values:   0.92776   0.95665   0.71173   1.000 0.01000
+ sig   :                                               
+    O19      O:
+ values:   0.44638   0.48319   0.20964   1.000 0.01000
+ sig   :                                               
+    O20      O:
+ values:   0.09955   0.11758   0.57312   1.000 0.01000
+ sig   :                                               
+    O21      O:
+ values:   0.25351   0.27581   0.39967   1.000 0.01000
+ sig   :                                               
+    O22      O:
+ values:   0.88242   0.90045   0.42688   1.000 0.01000
+ sig   :                                               
+    O23      O:
+ values:   0.04335   0.07224   0.28827   1.000 0.01000
+ sig   :                                               
+
+ Density: 5.0578 g/cm**3
+
+ Phase: BaTiO3_exp in histogram: PWDR BT N B2 S3.xy
+=======================================================================================================================================
+ Final refinement RF, RF^2 = 9.37%, 21.51% on 11 reflections
+ Durbin-Watson statistic = 0.121
+ Bragg intensity sum = 1.78e+06
+ Phase fraction  :    0.89247, sig  0.0037302 Weight fraction  :  0.84684, sig    0.00868
+
+ Phase: BaTiO3_P4mm in histogram: PWDR BT N B2 S3.xy
+=======================================================================================================================================
+ Final refinement RF, RF^2 = 17.31%, 33.91% on 23 reflections
+ Durbin-Watson statistic = 0.121
+ Bragg intensity sum = 1.79e+05
+ Phase fraction  :   0.091446, sig  0.0032957 Weight fraction  :  0.08677, sig    0.00329
+
+ Phase: H2Ti3O7 in histogram: PWDR BT N B2 S3.xy
+=======================================================================================================================================
+ Final refinement RF, RF^2 = 23.33%, 51.44% on 221 reflections
+ Durbin-Watson statistic = 0.121
+ Bragg intensity sum = 3.65e+04
+ Phase fraction  :   0.011112, sig  0.0020989 Weight fraction  :  0.04660, sig    0.00852
+
+ Phase: BaCO3 in histogram: PWDR BT N B2 S3.xy
+=======================================================================================================================================
+ Final refinement RF, RF^2 = 34.84%, 59.99% on 109 reflections
+ Durbin-Watson statistic = 0.121
+ Bragg intensity sum = 7.88e-06
+ Phase fraction  :      1e-12, sig 0.00065995 Weight fraction  :  0.00000, sig    0.00212
+
+ Phase: Ba2TiO4 in histogram: PWDR BT N B2 S3.xy
+=======================================================================================================================================
+ Final refinement RF, RF^2 = 27.86%, 50.86% on 606 reflections
+ Durbin-Watson statistic = 0.121
+ Bragg intensity sum = 2.17e+03
+ Phase fraction  : 0.00014028, sig 0.00052401 Weight fraction  :  0.00088, sig    0.00330
+
+ Phase: BaTi2O5 in histogram: PWDR BT N B2 S3.xy
+=======================================================================================================================================
+ Final refinement RF, RF^2 = 24.28%, 44.53% on 380 reflections
+ Durbin-Watson statistic = 0.121
+ Bragg intensity sum = 3.31e+04
+ Phase fraction  :  0.0049467, sig  0.0013217 Weight fraction  :  0.01891, sig    0.00499
+
+ Histogram: PWDR BT N B2 S3.xy histogram Id: 0
+=======================================================================================================================================
+ PWDR histogram weight factor = 1.000
+ Final refinement wR = 11.69% on 5982 observations in this histogram
+ Other residuals: R = 7.24%, R-bkg = 14.91%, wR-bkg = 11.69% wRmin = 2.65%
+ Instrument type: Bragg-Brentano
+
+ Resonant form factors:(ref: D.T. Cromer & D.A. Liberman (1981), Acta Cryst. A37, 267-268.)
+ Element:       Ba       Ti        O        H        C
+ f'     :   -1.050    0.218    0.049    0.000    0.018
+ f"     :    8.460    1.807    0.032    0.000    0.009
+
+ Sample Parameters:
+ names :         Scale         Shift  Transparency    SurfRoughA    SurfRoughB
+ values:      142.6502        0.0000        0.0000        0.0000        0.0000
+ sig   :        0.6716                                                        
+
+ Instrument Parameters:
+ names :        Zero
+ value :   -0.015281
+ sig   :    0.000643
+
+ Background function: chebyschev-1
+ value :       1284     -1122     555.4    -168.6     64.45    -6.308
+ sig   :      3.204     5.128     4.585     4.473      3.54     3.217
+ Background sums: empirical 6.55e+06, Debye 0, peaks 0, Total 6.55e+06
